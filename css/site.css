@@ -264,7 +264,8 @@ body[data-bidang=sosmed] .hasil [data-b=sosmed]{order:-1}
 .kasus-atas .deret{margin-top:26px}
 /* Video perkenalan di tiap proyek. Baru diunduh saat diputar. */
 .film{position:relative;margin-bottom:clamp(34px,4vw,60px);border-radius:14px;overflow:hidden;background:#000;aspect-ratio:16/9}
-.film video{display:block;width:100%;height:100%}
+.film .sampul,.film .sampul img,.film iframe{display:block;width:100%;height:100%;border:0}
+.film .sampul img{object-fit:cover}
 .putar{position:absolute;left:clamp(12px,2vw,26px);bottom:clamp(12px,2vw,26px);display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px 0 18px;border:0;border-radius:12px;background:var(--arang);color:var(--gading);font:600 17px/1 var(--teks);cursor:pointer}
 .putar:hover{background:#000}
 .putar[hidden]{display:none}
@@ -418,10 +419,10 @@ figure figcaption{font-size:15.5px;line-height:1.45;margin-top:10px}
 .fitur .ada-durasi{margin-top:22px}.fitur .ada-durasi .tombol{margin-top:0}
 
 /* Tombol putar di HP pindah ke bawah gambar supaya tidak menutupi tulisannya */
-.film video{cursor:pointer}
+.film .sampul{cursor:pointer}
 @media(max-width:680px){
   .film{aspect-ratio:auto}
-  .film video{height:auto;aspect-ratio:16/9}
+  .film .sampul img,.film iframe{height:auto;aspect-ratio:16/9}
   .film .putar{position:static;width:100%;justify-content:center;border-radius:0}
 }
 

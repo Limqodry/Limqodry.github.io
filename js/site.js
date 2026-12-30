@@ -171,27 +171,30 @@ document.addEventListener('change', e => {
   try { history.replaceState(null, '', '#' + e.target.value); } catch {}
 });
 
-/* ---------- Video proyek ---------- */
+/* ---------- Video proyek (YouTube, dimuat saat tombol putar ditekan) ---------- */
+const hentikanVideo = () => $$('.film.main').forEach(f => { f.replaceChildren(...f._asli); f.classList.remove('main'); });
 $$('.film').forEach(f => {
-  const v = f.querySelector('video'), b = f.querySelector('button');
-  const mulai = () => v.play().catch(() => {});
-  v.controls = false; b.hidden = false;
-  b.onclick = () => { b.hidden = true; v.controls = true; v.focus({preventScroll: true}); mulai(); };
-  v.onclick = () => { if (!b.hidden) b.click(); };
-  v.onplay = () => { b.hidden = true; v.controls = true; $$('.film video').forEach(x => { if (x !== v) x.pause(); }); };
-  v.onended = () => { v.controls = false; b.hidden = false; v.load(); };
-  /* Kalau browser menolak memutar langsung dari berkas, unduh dulu lalu putar */
-  v.onerror = async () => {
-    if (v.src.startsWith('blob:')) return;
-    try { const r = await fetch(v.src); if (!r.ok) return; v.src = URL.createObjectURL(await r.blob()); mulai(); } catch {}
+  const a = f.querySelector('.sampul'), b = f.querySelector('button');
+  f._asli = [...f.childNodes];
+  b.hidden = false;
+  const putar = e => {
+    if (e) e.preventDefault();
+    hentikanVideo();
+    const i = document.createElement('iframe');
+    i.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&rel=0&playsinline=1';
+    i.title = a.getAttribute('aria-label');
+    i.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    i.allowFullscreen = true;
+    f.replaceChildren(i);
+    f.classList.add('main');
   };
+  a.onclick = putar; b.onclick = putar;
 });
 $$('[data-putar]').forEach(b => {
   const f = b.closest('.view').querySelector('.film');
   b.hidden = false;
-  b.onclick = () => { f.scrollIntoView({behavior: tenang ? 'instant' : 'smooth', block: 'center'}); f.querySelector('button').click(); };
+  b.onclick = () => { f.scrollIntoView({behavior: tenang ? 'instant' : 'smooth', block: 'center'}); const t = f.querySelector('button'); if (t) t.click(); };
 });
-const hentikanVideo = () => $$('.film video').forEach(v => v.pause());
 
 /* ---------- Pembuka ---------- */
 const hero = $('#hero');
