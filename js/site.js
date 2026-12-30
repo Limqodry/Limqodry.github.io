@@ -188,6 +188,7 @@ $$('.film').forEach(f => {
     f.replaceChildren(i);
     f.classList.add('main');
   };
+  if (a.dataset.tab) { b.onclick = () => window.open(a.href, '_blank', 'noopener'); return; }
   a.onclick = putar; b.onclick = putar;
 });
 $$('[data-putar]').forEach(b => {
