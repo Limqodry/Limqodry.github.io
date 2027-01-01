@@ -9,58 +9,58 @@ const tenang = matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* ---------- Isi per bidang ---------- */
 const BIDANG = {
   semua: {
-    narasi: 'Mahasiswa Bisnis Digital Universitas Padjadjaran. Saya mengurus tim, menjalankan proyek lintas divisi, dan menyusun konten berdasarkan data.',
+    narasi: 'Mahasiswa Bisnis Digital Universitas Padjadjaran. Saya mengurus tim, menjalankan proyek, dan membuat konten.',
     bukti: [
-      ['126', 'panitia SAAEC 2026 yang saya pimpin sebagai Project Officer'],
-      ['156', 'mahasiswa baru yang didampingi 20 mentor di bawah koordinasi saya'],
+      ['126', 'panitia SAAEC 2026 yang saya pimpin'],
+      ['156', 'mahasiswa baru, didampingi 20 mentor yang saya koordinasi'],
       ['35', 'konten terbit untuk PT Karya Optima Group, dari target 20'],
-      ['23', 'cabang lomba yang berjalan dalam satu bulan kompetisi']],
+      ['23', 'cabang lomba dalam satu bulan']],
     kertas: [['buka-toa.jpg'], ['kog-view.jpg'], ['bitebox-twin.webp', 'bebas'], ['hydro-anatomi.jpg']],
-    proyek: 'Enam proyek, dari strategi bisnis sampai aplikasi web. Pilih bidang untuk mengubah urutannya.',
-    alam: 'Mulai dari staf magang BEM di semester pertama, sampai memimpin 126 panitia di semester keempat. Tiap peran memuat apa yang saya kerjakan dan apa hasilnya.',
+    proyek: 'Enam proyek, dari strategi bisnis sampai aplikasi web.',
+    alam: 'Dari staf magang BEM di semester pertama sampai memimpin 126 panitia di semester keempat.',
     urut: ['auto', 'kog', 'sirkula', 'bitebox', 'hydrosense', 'versa'],
     rel: {
       auto: 'Studi kasus Manajemen Strategis, 2026.', kog: '35 konten, 12.546 tayangan organik.', sirkula: 'Usability 4,45 dari 5, diuji ke 10 orang.',
       bitebox: 'Enam sprint, web app sudah live.', hydrosense: 'Dari PRD sampai purwarupa fisik.', versa: 'Sudah jadi prototipe fisik.'}
   },
   hr: {
-    narasi: 'Saya membangun sistem pendampingan, menjaga keterlibatan anggota, memetakan kapabilitas, dan mengoordinasi tim besar secara terstruktur.',
+    narasi: 'Saya membangun sistem pendampingan dan mengoordinasi tim besar.',
     bukti: [
       ['126', 'panitia SAAEC 2026 dalam tiga lapis: 11 pengurus inti, 21 manajer, 94 staf'],
       ['20', 'mentor Digivolution yang saya koordinasi untuk 156 mahasiswa baru'],
       ['31', 'mahasiswa baru yang saya dampingi selama lima hari PPLUS'],
       ['12', 'kesenjangan kapabilitas dipetakan dalam studi Astra Otoparts']],
     kertas: [['panitia.jpg'], ['kog-reels.jpg'], ['tutup-plakat.jpg', 'lebar'], ['tutup-piala.jpg']],
-    proyek: 'Dua proyek pertama paling dekat dengan HR: pemetaan kapabilitas dan koordinasi tim kreatif.',
-    alam: 'Tujuh dari 16 peran saya, yang paling dekat dengan HR. Pilih Semua untuk melihat sisanya.',
+    proyek: 'Dua proyek pertama paling dekat dengan HR.',
+    alam: 'Tujuh dari 16 peran saya yang paling dekat dengan HR.',
     urut: ['auto', 'kog', 'bitebox', 'sirkula', 'hydrosense', 'versa'],
     rel: {auto: '12 kesenjangan kapabilitas dipetakan dengan skema Build, Buy, Partner.', kog: 'Mengoordinasi tim kreatif enam orang.'}
   },
   pm: {
-    narasi: 'Saya memimpin proyek dari rancangan sampai eksekusi lintas divisi, dengan anggaran, risiko, dan laporan yang terukur.',
+    narasi: 'Saya memimpin proyek dari rancangan sampai eksekusi, lengkap dengan anggaran dan risikonya.',
     bukti: [
       ['648', 'peserta dan 23 cabang lomba dalam satu bulan kompetisi SAAEC 2026'],
       ['Rp15 jt', 'surplus akhir SAAEC 2026, setelah tahun sebelumnya defisit'],
       ['15', 'risiko, 7 program, dan 8 KPI dalam rencana 12 bulan Astra Otoparts'],
       ['6', 'sprint BiteBox sampai web app-nya live']],
     kertas: [['tutup-piala.jpg'], ['kog-view.jpg'], ['bitebox-twin.webp', 'bebas'], ['panitia.jpg']],
-    proyek: 'Empat proyek pertama menunjukkan cara saya mengelola lingkup, jadwal, risiko, dan anggaran.',
-    alam: 'Delapan dari 16 peran saya, yang paling dekat dengan Project Management. Pilih Semua untuk melihat sisanya.',
+    proyek: 'Empat proyek pertama paling dekat dengan Project Management.',
+    alam: 'Delapan dari 16 peran saya yang paling dekat dengan Project Management.',
     urut: ['auto', 'kog', 'bitebox', 'hydrosense', 'sirkula', 'versa'],
     rel: {
       auto: '7 program, 25 aktivitas, dan stage-gate untuk dana Rp200 miliar.', kog: 'Memimpin enam orang, 35 konten dari target 20.',
       bitebox: 'Scrum enam sprint, tiga user story tuntas.', hydrosense: '12 sprint, sembilan risiko, proyeksi 24 bulan.'}
   },
   sosmed: {
-    narasi: 'Saya merancang konten dari tujuan dan cerita, menjalankan jadwal editorial lintas peran, lalu mengevaluasi hasilnya dengan metrik.',
+    narasi: 'Saya merancang konten, menjalankan jadwal editorial, lalu mengukur hasilnya.',
     bukti: [
       ['12.546', 'tayangan organik dalam dua bulan untuk PT Karya Optima Group, mulai dari 0 post'],
       ['30,94%', 'engagement rate by reach, tanpa iklan'],
       ['35', 'konten terbit, dari target 20'],
-      ['>1 jt', 'tayangan media sosial SAAEC 2026, dikerjakan tim publikasi yang saya bawahi']],
+      ['>1 jt', 'tayangan media sosial SAAEC 2026']],
     kertas: [['kog-share.jpg'], ['kog-view.jpg'], ['kog-reels.jpg', 'lebar'], ['buka-oranye.jpg']],
-    proyek: 'Mulai dari kampanye Karya Optima Group, lalu dua proyek yang berangkat dari riset pengguna.',
-    alam: 'Enam dari 16 peran saya, yang paling dekat dengan Social Media. Pilih Semua untuk melihat sisanya.',
+    proyek: 'Mulai dari kampanye Karya Optima Group.',
+    alam: 'Enam dari 16 peran saya yang paling dekat dengan Social Media.',
     urut: ['kog', 'bitebox', 'sirkula', 'auto', 'hydrosense', 'versa'],
     rel: {
       kog: '35 konten, 12.546 tayangan, 90–93% dari bukan pengikut.', bitebox: 'Persona penjelajah kuliner usia 18 sampai 30 tahun.',
